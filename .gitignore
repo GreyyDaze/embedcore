@@ -1,0 +1,12 @@
+node_modules
+out
+.DS_Store
+.eslintcache
+*.log*
+documents/
+# No
+node_modules/
+build/
+dist/
+.env
+.vscode/
